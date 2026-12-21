@@ -18,5 +18,5 @@ brew install --cask jackiejlzw/jamlo/jamlo
 ## Verify Binaries
 
 - Separate native **Apple Silicon (`aarch64`)** and **Intel (`x64`)** `.dmg` installers, signed and notarized by Apple.
-- Public SHA-256 checksums: `https://cdn.jamlo.app/releases/v1.0.2/SHA256SUMS.txt`
+- Public SHA-256 checksums: `https://cdn.jamlo.app/releases/v1.0.3/SHA256SUMS.txt`
 - Zero-login Web Studio & full benchmarks: [jamlo.app](https://jamlo.app/) · [jamlo.app/benchmarks/](https://jamlo.app/benchmarks/)

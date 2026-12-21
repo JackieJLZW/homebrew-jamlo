@@ -1,9 +1,9 @@
 cask "jamlo" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.0.2"
-  sha256 arm:   "f5a20752ce628f5f1e9c0258b3d3f768ea1b932fdda1fb1dfdada991a17d29ad",
-         intel: "dfa5e39467b3d8a99d8acb964ad7ede293ab91d7ff31b97cddc5b2d2f2a33374"
+  version "1.0.3"
+  sha256 arm:   "0d17d42e379c52013147b05e6bcc37c7c92f33f730b861bd8f4d898355dfbde1",
+         intel: "7fac735fe1fe28701c421ce9709b6656a75327227303c2f711efadf76c6bf062"
 
   url "https://cdn.jamlo.app/releases/v#{version}/Jamlo_#{version}_#{arch}.dmg"
   name "Jamlo"
