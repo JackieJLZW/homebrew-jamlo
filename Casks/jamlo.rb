@@ -1,13 +1,13 @@
 cask "jamlo" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.7.0"
-  sha256 arm:   "8387ff47caf89f5a75d193195603dcf8df10cc89f313231d43eabdd408b84ce7",
-         intel: "49ed8cb396a11198ed34522c81f008de600a37f97cd842d43fe21758462ee121"
+  version "1.8.0"
+  sha256 arm:   "7ebe660705fcb1b179e75b93648f4d0bb94ee95d9c5075c5f234faba243bde35",
+         intel: "549b63c28632c6a32fc61d802a76abe6c8c0b759120360b60d786f32f1c046c2"
 
   url "https://cdn.jamlo.app/releases/v#{version}/Jamlo_#{version}_#{arch}.dmg"
   name "Jamlo"
-  desc "Offline music speed & pitch changer, 6-stem AI, live chords & guitar/bass TAB"
+  desc "Offline music speed & pitch changer, 6-stem AI, video slow-down, tuner & TAB"
   homepage "https://jamlo.app/"
 
   livecheck do
